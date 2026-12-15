@@ -1,8 +1,8 @@
 import CouncilRoster from '../components/CouncilRoster'
 
 export default function CouncilMembersPage() {
-  return <main><h1>Council Members</h1>
+  return <section><h1>Council Members</h1>
     <p>Experimental roster. Open a member to view their draft dossier.</p>
     <CouncilRoster />
-  </main>
+  </section>
 }
