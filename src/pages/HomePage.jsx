@@ -52,7 +52,7 @@ export default function HomePage() {
 
           <div className="quick-actions">
             <Link to="/studio">Open Studio</Link>
-            <Link to="/members">View Dossiers</Link>
+            <Link to="/members">View roster</Link>
             <Link to="/training">Training Lab</Link>
           </div>
         </article>
